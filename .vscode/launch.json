@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Island AidHub (Android)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "deviceId": "ALTLJV5916H06506",
+      "flutterMode": "debug"
+    },
+    {
+      "name": "Island AidHub (Any Device)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "flutterMode": "debug"
+    }
+  ]
+}

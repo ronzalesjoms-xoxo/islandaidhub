@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "136413553611",
+    "project_id": "islandaidhub",
+    "storage_bucket": "islandaidhub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136413553611:android:347c6322669ff00abd0c4e",
+        "android_client_info": {
+          "package_name": "com.guimaras.aidhub.island_aidhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANEpXEM6IhOBAh5qgrpaViW6P0RKsYEfs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

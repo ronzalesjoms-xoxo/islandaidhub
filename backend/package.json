@@ -1,0 +1,12 @@
+{
+  "name": "island_aidhub_backend_disabled",
+  "version": "1.0.0",
+  "description": "Backend disabled — placeholder package.json",
+  "private": true
+}
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
